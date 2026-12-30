@@ -1,6 +1,6 @@
-#!/usr/bin/env python3
+#!/usr/bin/python3
 def print_last_digit(number):
-    if number < 0:
-        return number % 10
-    else:
-        return -(-(number) % 10)
+    """Print and return the last digit of a number."""
+    digit = abs(number) % 10
+    print("{:d}".format(digit), end="")
+    return digit
